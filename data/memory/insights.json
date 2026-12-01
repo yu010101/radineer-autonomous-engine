@@ -2177,8 +2177,17 @@
         "x_posts": []
       },
       "collected_at": "2026-11-29T21:04:23.976Z"
+    },
+    {
+      "date": "2026-12-01",
+      "performance": {
+        "date": "2026-12-01",
+        "note_articles": [],
+        "x_posts": []
+      },
+      "collected_at": "2026-12-01T03:25:30.348Z"
     }
   ],
-  "last_updated": "2026-11-29T21:04:23.976Z",
+  "last_updated": "2026-12-01T03:25:30.348Z",
   "version": 1
 }
