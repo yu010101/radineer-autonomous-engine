@@ -2447,8 +2447,17 @@
         "x_posts": []
       },
       "collected_at": "2026-12-30T19:59:35.089Z"
+    },
+    {
+      "date": "2026-12-31",
+      "performance": {
+        "date": "2026-12-31",
+        "note_articles": [],
+        "x_posts": []
+      },
+      "collected_at": "2026-12-31T20:21:15.509Z"
     }
   ],
-  "last_updated": "2026-12-30T19:59:35.089Z",
+  "last_updated": "2026-12-31T20:21:15.509Z",
   "version": 1
 }
